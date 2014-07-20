@@ -7,7 +7,7 @@ You can use gradle wrapper(gradlew, included) instead of installing gradle.
 ## Clone Project
 
 1. Open a command prompt.
-2. Execute following commands.
+2. Run following commands.
 
 >Commands
 
@@ -17,7 +17,7 @@ You can use gradle wrapper(gradlew, included) instead of installing gradle.
 ## Build
 
 1. Open a command prompt.
-2. Execute following commands.
+2. Run following commands.
 
 >Commands
 
