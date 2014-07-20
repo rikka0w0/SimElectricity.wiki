@@ -1,6 +1,3 @@
-# Contributing
-
-
 ## Requirements
 JDK & Git installed and accessible.
 
