@@ -46,7 +46,7 @@ In your common proxy, add a stub(skip this if you already have one):
 	$ public void registerRenders() {}
 Note: 
 1. Don't forget to call proxy.registerRenders(), it's a common mistake 23333333333333333333333333333333333333333333
-2. proxy is define by a @SidedProxy
-3. Texture files should be located in src\main\resources\assets\sime_essential\textures\blocks\cable, a valid texture name looks like: essential_cable_aluminum_thin_inventory.png, essential_cable_copper_medium_copper.png, essential_cable_copper_medium_insulator.png, corresponding to inventory texture (the item on players hand), conductor(copper) and insulator(rubber)
+2. proxy is defined by a @SidedProxy
+3. Texture files should locate in src\main\resources\assets\sime_essential\textures\blocks\cable, a valid texture name looks like: essential_cable_aluminum_thin_inventory.png, essential_cable_copper_medium_copper.png, essential_cable_copper_medium_insulator.png, corresponding to inventory texture (the item on players hand), conductor(copper) and insulator(rubber)
 
 Note: You can have your own cable implementation, cover panel supporting is not compulsory.
