@@ -1,11 +1,12 @@
 The SimElectricity(SE) EnergyNet is conceptually different to any existing Minecraft Mod energy net, it relies on a completely different mechanism. Instead of simulating energy flows, the SE EnergyNet preforms nodal analysis (by using Kirchhoff's current law) on a generated circuit diagram, then calculates nodal voltages and finally determine the magnitude and direction of energy flow.
 
-## Advantage
+## Advantages
 Compare to other EnergyNet, our one offers numbers of unique benefits:
 1. Multi-threading: harvest the power of multi-core processor, better TPS! (Tick Per Second)
-2. Realistic loss: transmission lines are not lossless, the loss is proportional to the square of current which is how it behaves in reality.
-3. Prevents perpetual energy duplicators from mathematical level!
-4. Grid: allow energy to be transmitted over a great distance, no teleporting!
+2. Grid: allow energy to be transmitted over a great distance, no teleporting!
+3. Realistic loss: transmission lines are not lossless, the loss is proportional to the square of current which is how it behaves in reality.
+4. Realistic units: Volts, Amperes, Ohms, Watts, Joules and Kilowatt Hour
+5. Prevents perpetual energy duplicators from mathematical level!
 
 ## Basic Concepts
 The SE EnergyNet defines two types of object: TileEntity-Based(generators, machines, switches, diodes, transformers e.t.c) and Grid-Based(transmission lines, power transformers, high voltage switches).
