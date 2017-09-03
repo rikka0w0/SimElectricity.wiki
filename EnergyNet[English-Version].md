@@ -12,7 +12,7 @@ Compare to other EnergyNet, our one offers numbers of unique benefits:
 The SE EnergyNet defines two types of object: TileEntity-Based(generators, machines, switches, diodes, transformers e.t.c) and Grid-Based(transmission lines, power transformers, high voltage switches).
 **The fundamental distinction is how they react to chunk loading and unloading.**
 
-TileEntity-Based objects (ISECableTile and ISETile) are more like a IC2 machine, they must have a host TileEntity. They are removed from the EnergyNet after the chunk containing them is unloaded. In another word, they will not work when there's no player near by. (Just like vanilla furnace)
+TileEntity-Based objects (ISECableTile and ISETile) are more like IC2 machines, they must have host TileEntity. They are removed from the EnergyNet after the chunk containing them is unloaded. In another word, they will not work when there's no player near by. (Just like vanilla furnace)
 
 Grid-Based objects exist all the time, even if nobody is in the server. In fact, their existence, parameters and connections are stored separately to the chunk data. Chunk loading/unloading doesn't affect them at all, that's why players can transmit power along a super long transmission line without having chunks in the middle to be loaded.
 
