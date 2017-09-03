@@ -1,6 +1,6 @@
-SimElectricity offers a number of cover panel (led, voltage sensor, BuildCraft façade), they have different functions/looks. Their function (Redstone, ability to give off light) relies on their host block and tileEntity (Usually cable). Normally, cable blocks are not full blocks, advanced rendering and collision box implementation defines their complex shape.
+One of SimElectricity's greatest feature is cover panel (led, voltage sensor, BuildCraft façade), they offer different functions and have different appearance. Their function (Redstone, ability to give off light) relies on their host block and tileEntity (Usually cable). Cable blocks are not ordinary blocks, in most case they require advanced rendering and collision box implementation.
 
-All of these demand extremely complicated and boring coding. The good news is, if you just want to create your own cable(similar to the one in package essential) with custom thickness, resistivity and texture, you don't actually need much coding. To do this, follow the steps below:
+All of these demand extremely complicated and boring coding. The good news is, if you just want to create your own cable(similar to the one in package essential) with custom thickness, resistivity and texture, actually you don't need much coding. To do this, follow the steps below:
 
 # Block
 Create your own Block class, your class should extend BlockCable in the essential package:
