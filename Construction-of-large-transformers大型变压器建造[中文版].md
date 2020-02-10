@@ -15,7 +15,7 @@ SimElectricity中的大型结构需要在世界中建造，而不是在工作台
 ![transformer layer3](https://github.com/RoyalAliceAcademyOfSciences/SimElectricity/blob/master/documentation/transformer%20layer3.png?raw=true)
 * 注意：第3层图示中左下角为变压器油桶支撑，而不是变压器外壳。
 #### 第4层
-![transformer layer4](https://github.com/RoyalAliceAcademyOfSciences/SimElectricity/blob/master/documentation/transformer%20layer1.png?raw=true)
+![transformer layer4](https://github.com/RoyalAliceAcademyOfSciences/SimElectricity/blob/master/documentation/transformer%20layer4.png?raw=true)
 #### 第5层
 ![transformer layer5](https://github.com/RoyalAliceAcademyOfSciences/SimElectricity/blob/master/documentation/transformer%20layer5.png?raw=true)
 
