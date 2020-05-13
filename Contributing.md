@@ -15,4 +15,4 @@ Pickup your IDE (Eclipse or IDEA) and follow [these steps](https://github.com/Ro
 
 ## 3. Make changes, commit and push to your own fork
 
-## 5. Contact authors ([rikka0w0](https://github.com/rikka0w0)) and send [pull requests](https://github.com/RoyalAliceAcademyOfSciences/SimElectricity/pulls) to this repo
+## 4. Contact authors ([rikka0w0](https://github.com/rikka0w0)) and send [pull requests](https://github.com/RoyalAliceAcademyOfSciences/SimElectricity/pulls) to this repo
