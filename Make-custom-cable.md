@@ -59,21 +59,41 @@ for (BlockBase block: blocks)
 You can either create your own TileEntity Class that extends TileCable or just simply use TileCable. Don't forget to register the TileEntity for all of your cable types!
 
 # Rendering
-You need to have a json model file in `assets/MODID/models/item` to provide the inventory item model, the file name is like: `cable_name_copper.json`. The rule is that the cable name joined with the type name, seperated by `_`, then followed by `.json`.
-In your client proxy (Methods in ClientProxy only gets called on the client side not server side, things like renders are registered here. If you don't know this, google it, almost every Minecraft Forge Mod should have one):
+1. You need to have a json model file in `assets/MODID/models/item` to provide the inventory item model, the file name is like: `cable_name_copper.json`. The rule is that the cable name joined with the type name, seperated by `_`, then followed by `.json`.
 ```
-@Override
-public void registerRenders() {
-	RenderBlockCable.bakeCableModel(MyMod.myCable);
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "MODID:item/cable_name_copper_inventory"
+  }
 }
 ```
-In your common proxy, add a stub(skip this if you already have one):
+2. To render the cable in the world, first you need to by-pass the json blockstate loader. Create a file in `assets/MODID/blockstates`, file name is the same as in step 1:
 ```
-public void registerRenders() {}
+{
+  "variants": {
+    "waterlogged=false": {
+      "model": "minecraft:block/torch"
+    },
+    "waterlogged=true": {
+      "model": "minecraft:block/torch"
+    }
+  }
+}
 ```
-Note: 
-1. Don't forget to call proxy.registerRenders(), it's a common mistake 23333333333333333333333333333333333333333333
-2. proxy is defined by a @SidedProxy
-3. Texture files should locate in src\main\resources\assets\sime_essential\textures\blocks\cable, a valid texture name looks like: essential_cable_aluminum_thin_inventory.png, essential_cable_copper_medium_copper.png, essential_cable_copper_medium_insulator.png, corresponding to inventory texture (the item on players hand), conductor(copper) and insulator(rubber)
+3. Create your CableModel:
+```
+CableModel cableModel;
+...
+cableModel = new CableModel(blockCable);
+```
+Cable textures should be placed in `assets/MODID/models/block/cable/`, there are two possible suffixies: "_insulator" and "_conductor". File names are like: "cable_name_copper_insulator.png" and "cable_name_copper_conductor.png".
+4. Call `cableModel.onPreTextureStitchEvent` in TextureStitchEvent.Pre event (bus = Mod.EventBusSubscriber.Bus.MOD).
+5. Call `cableModel.onModelBakeEvent` in ModelBakeEvent event (bus = Mod.EventBusSubscriber.Bus.MOD), and then replace the dummy block model with CableModel:
+`event.getModelRegistry().put(BlockModelShapes.getModelLocation(blockstate), cableModel);`
+__You need to have one CableModel for each instances of BlockCable__
 
+# CoverPanel Support
+By default, TileCable and BlockCable supports cover panels. To display facade panels correctly, you need to register it:
+`registerColoredFacadeHost(blockCable)`
 Note: You can have your own cable implementation, cover panel supporting is not compulsory.
