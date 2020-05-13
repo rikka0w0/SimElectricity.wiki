@@ -1,8 +1,8 @@
 ## Requirements 
 
-JDK & Git installed and accessible.
+JDK & Git must be installed and accessible.
 
-You can use gradle wrapper(gradlew, included) instead of installing gradle.
+You can use the gradle wrapper included (gradlew) instead of manually installing another gradle.
 
 ## Clone Project
 
