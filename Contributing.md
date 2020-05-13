@@ -11,39 +11,8 @@ You can use gradle wrapper(gradlew, included) instead of installing gradle.
 
 ## 2. Setup Workspace
 
-1. Open a command prompt and navigate to `SimElectricity/simElectricity/`.
-2. Run following commands.
+Pickup your IDE (Eclipse or IDEA) and follow [these steps](https://github.com/RoyalAliceAcademyOfSciences/SimElectricity/wiki/Obtain-the-Source-Code,-Build-and-Test)
 
-> Commands
+## 3. Make changes, commit and push to your own fork
 
-If you use `Eclipse` instead of `IntelliJ IDEA`, just replace `idea` with `eclipse`.
-
-**Windows:**
-
-	$ gradlew clean setupDecompWorkspace
-	$ gradlew idea
-
-**GNU/Linux:**
-
-	$ chmod +x gradlew
-	$ ./gradlew clean setupDecompWorkspace
-	$ ./gradlew idea
-
-**Mac OS X:**
-
-	$ bash gradlew clean setupDecompWorkspace
-	$ bash gradlew idea
-
-## 3. Setup IDE workspace
-
-**Eclipse:**
-
-Set your workspace to `SimElectricity/simElectricity/eclipse`.
-
-**IntelliJ IDEA**
-
-Just double click `simElectricity.ipr`, open the project.
-
-## 4. Make changes and commit to your fork
-
-## 5. Send pull requests
+## 5. Contact authors ([rikka0w0](https://github.com/rikka0w0)) and send [pull requests](https://github.com/RoyalAliceAcademyOfSciences/SimElectricity/pulls) to this repo
