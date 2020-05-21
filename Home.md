@@ -6,6 +6,18 @@ Master branch build status
 Latest build:
 download_url: https://s3-ap-northeast-1.amazonaws.com/kagurazaka-mana/RoyalAliceAcademyOfSciences/SimElectricity/174/174.1/build/libs/SimElectricity-1.0.0.jar
 
+https://travis-ci.org/github/RoyalAliceAcademyOfSciences/SimElectricity/branches
+第一个
+```
+<div class="branches">
+...
+<section class="default-branch">
+...
+<span class="label-align">
+            143 builds
+      </span>
+```
+
 **For Players:**
 - 35kV-10kV Transformer Construction (English version not available for now)
 - [35kV 10kV大型变压器建造](https://github.com/RoyalAliceAcademyOfSciences/SimElectricity/wiki/35kV-10kV%E5%A4%A7%E5%9E%8B%E5%8F%98%E5%8E%8B%E5%99%A8%E5%BB%BA%E9%80%A0%5B%E4%B8%AD%E6%96%87%E7%89%88%5D) Chinese version of "35kV-10kV Transformer Construction"
