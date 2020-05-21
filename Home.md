@@ -4,22 +4,11 @@ Master branch build status
 [![Build Status](https://travis-ci.org/RoyalAliceAcademyOfSciences/SimElectricity.svg?branch=master)](https://travis-ci.org/RoyalAliceAcademyOfSciences/SimElectricity)
 
 Latest build:
-download_url: https://s3-ap-northeast-1.amazonaws.com/kagurazaka-mana/RoyalAliceAcademyOfSciences/SimElectricity/174/174.1/build/libs/SimElectricity-1.0.0.jar
+download_url: https://s3-ap-northeast-1.amazonaws.com/kagurazaka-mana/RoyalAliceAcademyOfSciences/SimElectricity/176/176.1/build/libs/SimElectricity-1.0.0.jar
 
-https://travis-ci.org/github/RoyalAliceAcademyOfSciences/SimElectricity/branches
-第一个
+Get latest build number (Linux command):
 ```
-<div class="branches">
-...
-<section class="default-branch">
-...
-<span class="label-align">
-            143 builds
-      </span>
-```
-
-```
-curl https://api.travis-ci.org/repos/RoyalAliceAcademyOfSciences/SimElectricity/builds.json?branch.name=master&limit=5&build.event_type=push,api,cron
+curl "https://api.travis-ci.org/repos/RoyalAliceAcademyOfSciences/SimElectricity/builds.json?branch.name=master&limit=1&build.event_type=push" --silent | grep -o \"number\":\"[0-9]* | head -n 1 | tr '\"' '\n' | tail -1
 ```
 
 
