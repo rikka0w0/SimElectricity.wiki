@@ -17,7 +17,9 @@ download_url: https://s3-ap-northeast-1.amazonaws.com/kagurazaka-mana/RoyalAlice
 - [Introduction to the EnergyNet](https://github.com/RoyalAliceAcademyOfSciences/SimElectricity/wiki/Introduction-to-the-EnergyNet-%5BEnglish-Version%5D)
 - [能源网简介](https://github.com/RoyalAliceAcademyOfSciences/SimElectricity/wiki/EnergyNet%E8%83%BD%E6%BA%90%E7%BD%91%5B%E4%B8%AD%E6%96%87%E7%89%88%5D) Chinese version of "Introduction to the EnergyNet"
 
-Get latest build number (Linux command):
+Download the latest build (Linux command):
 ```
-curl "https://api.travis-ci.org/repos/RoyalAliceAcademyOfSciences/SimElectricity/builds.json?branch.name=master&limit=1&build.event_type=push" --silent | grep -o \"number\":\"[0-9]* | head -n 1 | tr '\"' '\n' | tail -1
+BuildId=$(curl "https://api.travis-ci.org/repos/RoyalAliceAcademyOfSciences/SimElectricity/builds.json?branch.name=master&limit=1&build.event_type=push" --silent | grep -o \"number\":\"[0-9]* | head -n 1 | tr '\"' '\n' | tail -1)
+wget https://s3-ap-northeast-1.amazonaws.com/kagurazaka-mana/RoyalAliceAcademyOfSciences/SimElectricity/$BuildId/$BuildId.1/build/libs/SimElectricity-1.0.0.jar
 ```
+
