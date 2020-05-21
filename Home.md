@@ -18,6 +18,11 @@ https://travis-ci.org/github/RoyalAliceAcademyOfSciences/SimElectricity/branches
       </span>
 ```
 
+```
+curl https://api.travis-ci.org/repos/RoyalAliceAcademyOfSciences/SimElectricity/builds.json?branch.name=master&limit=5&build.event_type=push,api,cron
+```
+
+
 **For Players:**
 - 35kV-10kV Transformer Construction (English version not available for now)
 - [35kV 10kV大型变压器建造](https://github.com/RoyalAliceAcademyOfSciences/SimElectricity/wiki/35kV-10kV%E5%A4%A7%E5%9E%8B%E5%8F%98%E5%8E%8B%E5%99%A8%E5%BB%BA%E9%80%A0%5B%E4%B8%AD%E6%96%87%E7%89%88%5D) Chinese version of "35kV-10kV Transformer Construction"
