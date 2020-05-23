@@ -3,8 +3,7 @@ Welcome to the SimElectricity wiki!
 Master branch build status
 [![Build Status](https://travis-ci.org/RoyalAliceAcademyOfSciences/SimElectricity.svg?branch=master)](https://travis-ci.org/RoyalAliceAcademyOfSciences/SimElectricity)
 
-Latest build:
-download_url: https://s3-ap-northeast-1.amazonaws.com/kagurazaka-mana/RoyalAliceAcademyOfSciences/SimElectricity/176/176.1/build/libs/SimElectricity-1.0.0.jar
+Join our discord channel: https://discord.gg/8gAmutR
 
 **For Players:**
 - 35kV-10kV Transformer Construction (English version not available for now)
